@@ -7,3 +7,5 @@
 4. Scroll down through the list of plugins to find the newly installed plugin.
 
 5. Click on the 'Install' link to install the plugin.
+
+Next: [[ Configuration| Configuration]]
