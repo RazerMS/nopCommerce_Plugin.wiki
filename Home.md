@@ -1,4 +1,4 @@
-[[/images/molpay-developer.jpg]]
+![](https://github.com/MOLPay/Magento_Plugin/wiki/images/molpay-developer.jpg)
 
 Welcome to the nopCommerce_Plugin wiki!
 The MOLPay nopCommerce Plugin makes it easy to add MOLPay support to your nopCommerce shopping cart.  In this wiki, we will discuss how to install & configure your application to use the plugin.
