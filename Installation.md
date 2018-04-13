@@ -4,7 +4,7 @@
 
 3. Restart your application (or click 'Reload list of plugins' button).
 
-4. Scroll down through the list of plugins to find the newly installed plugin.
+4. Scroll down through the list of plugins to find MOLPay plugin.
 
 5. Click on the 'Install' link to install the plugin.
 
